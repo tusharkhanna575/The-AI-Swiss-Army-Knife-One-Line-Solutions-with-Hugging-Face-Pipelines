@@ -1,0 +1,8 @@
+transformers>=4.45
+torch
+sentencepiece
+pandas
+matplotlib
+pillow
+scikit-image
+notebook
